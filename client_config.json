@@ -1,0 +1,10 @@
+{
+  "ios_version": "21.03.2",
+  "ios_ua": "com.google.ios.youtube/21.03.2 (iPhone16,2; U; CPU iOS 18_7_2 like Mac OS X)",
+  "android_vr_version": "1.65.10",
+  "android_vr_ua": "com.google.android.apps.youtube.vr.oculus/1.65.10 (Linux; U; Android 12L; Quest 3 Build/SQ3A.220605.009.A1) gzip",
+  "android_version": "21.03.36",
+  "android_ua": "com.google.android.youtube/21.03.36 (Linux; U; Android 15; Pixel 9 Pro Build/AP3A.240905.015.A2) gzip",
+  "android_music_version": "8.10.52",
+  "android_music_ua": "com.google.android.apps.youtube.music/8.10.52 (Linux; U; Android 15; Pixel 9 Pro Build/AP3A.240905.015.A2) gzip"
+}
